@@ -1,0 +1,6 @@
+@ConstructionMRP.API_HostAddress = http://localhost:5049
+
+GET {{ConstructionMRP.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

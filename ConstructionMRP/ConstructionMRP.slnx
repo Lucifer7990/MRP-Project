@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ConstructionMRP.API/ConstructionMRP.API.csproj" />
+    <Project Path="src/ConstructionMRP.Domain/ConstructionMRP.Domain.csproj" />
+  </Folder>
+</Solution>

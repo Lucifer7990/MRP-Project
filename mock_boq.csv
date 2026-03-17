@@ -1,0 +1,5 @@
+ItemCode,Description,Unit,Quantity,Rate,Remarks
+EARTH-001,Excavation in all soils,CUM,150.5,250,Foundation work
+CONC-M25,PCC 1:2:4,CUM,45,4500,Basement
+STEEL-TMT,TMT Bars Fe500,MT,12,65000,Columns and Beams
+BRICK-A,Class A Bricks 9 inch,SQM,120,850,Superstructure
